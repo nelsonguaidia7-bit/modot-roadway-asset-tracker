@@ -1,0 +1,46 @@
+segment_id,route,corridor_name,mile_marker,condition_score,daily_traffic_aadt,last_inspection,priority_status
+NE-MO-79-001,MO-79,Mississippi River Scenic Route,19.4,67,11187,2025-12-20,MODERATE
+NE-US-36-002,US-36,Monroe City - Hannibal Connector,14.9,95,6894,2026-07-14,GOOD
+NE-I-72-003,I-72,Mark Twain Memorial Bridge Approach,4.4,85,14823,2026-09-22,GOOD
+NE-US-24-004,US-24,Palmyra - Quincy Corridor,9.9,81,17516,2025-12-04,GOOD
+NE-US-24-005,US-24,Palmyra - Quincy Corridor,42.1,85,11270,2026-11-01,GOOD
+NE-US-24-006,US-24,Palmyra - Quincy Corridor,6.9,77,26693,2026-05-10,GOOD
+NE-US-36-007,US-36,Monroe City - Hannibal Connector,32.4,96,5202,2025-12-13,GOOD
+NE-US-36-008,US-36,Monroe City - Hannibal Connector,8.6,86,7496,2026-10-31,GOOD
+NE-US-61-009,US-61,Hannibal Corridor,10.9,43,23006,2026-05-16,CRITICAL
+NE-US-36-010,US-36,Monroe City - Hannibal Connector,12.5,43,4668,2026-09-03,MODERATE
+NE-US-61-011,US-61,Hannibal Corridor,16.1,44,24073,2025-12-05,CRITICAL
+NE-US-36-012,US-36,Monroe City - Hannibal Connector,38.3,65,25038,2026-05-04,MODERATE
+NE-US-24-013,US-24,Palmyra - Quincy Corridor,8.5,62,13613,2026-02-10,MODERATE
+NE-US-61-014,US-61,Hannibal Corridor,24.9,55,25253,2026-02-11,CRITICAL
+NE-I-72-015,I-72,Mark Twain Memorial Bridge Approach,22.8,82,23948,2026-02-26,GOOD
+NE-US-61-016,US-61,Hannibal Corridor,26.7,77,11040,2026-07-22,GOOD
+NE-MO-79-017,MO-79,Mississippi River Scenic Route,8.4,70,8981,2026-08-26,GOOD
+NE-MO-79-018,MO-79,Mississippi River Scenic Route,45.9,74,8059,2026-05-24,GOOD
+NE-US-61-019,US-61,Hannibal Corridor,44.3,65,4941,2026-09-23,MODERATE
+NE-US-24-020,US-24,Palmyra - Quincy Corridor,13.5,72,8676,2026-01-23,GOOD
+NE-MO-79-021,MO-79,Mississippi River Scenic Route,36.7,83,5680,2026-10-11,GOOD
+NE-US-24-022,US-24,Palmyra - Quincy Corridor,11.6,80,25669,2026-08-17,GOOD
+NE-US-24-023,US-24,Palmyra - Quincy Corridor,36.4,62,25917,2026-03-28,MODERATE
+NE-MO-79-024,MO-79,Mississippi River Scenic Route,14.9,53,13161,2026-04-12,CRITICAL
+NE-I-72-025,I-72,Mark Twain Memorial Bridge Approach,28.1,67,4488,2026-01-04,MODERATE
+NE-US-61-026,US-61,Hannibal Corridor,17.2,44,7175,2026-09-28,MODERATE
+NE-US-61-027,US-61,Hannibal Corridor,42.2,55,3167,2026-04-04,MODERATE
+NE-US-36-028,US-36,Monroe City - Hannibal Connector,42.6,53,24144,2026-04-27,CRITICAL
+NE-US-36-029,US-36,Monroe City - Hannibal Connector,19.5,78,18827,2026-09-29,GOOD
+NE-US-36-030,US-36,Monroe City - Hannibal Connector,24.7,63,9365,2026-06-16,MODERATE
+NE-US-24-031,US-24,Palmyra - Quincy Corridor,23.8,63,11265,2026-02-24,MODERATE
+NE-US-61-032,US-61,Hannibal Corridor,16.7,59,27298,2026-08-31,CRITICAL
+NE-US-36-033,US-36,Monroe City - Hannibal Connector,23.5,87,21907,2026-08-07,GOOD
+NE-I-72-034,I-72,Mark Twain Memorial Bridge Approach,37.9,49,19709,2026-03-17,CRITICAL
+NE-I-72-035,I-72,Mark Twain Memorial Bridge Approach,45.7,45,23733,2026-05-10,CRITICAL
+NE-I-72-036,I-72,Mark Twain Memorial Bridge Approach,13.6,80,8323,2025-12-30,GOOD
+NE-US-24-037,US-24,Palmyra - Quincy Corridor,37.4,75,10866,2026-04-06,GOOD
+NE-US-24-038,US-24,Palmyra - Quincy Corridor,17.1,70,3022,2025-12-12,GOOD
+NE-MO-79-039,MO-79,Mississippi River Scenic Route,21.8,81,18103,2026-07-02,GOOD
+NE-I-72-040,I-72,Mark Twain Memorial Bridge Approach,5.6,87,25278,2026-01-21,GOOD
+NE-US-36-041,US-36,Monroe City - Hannibal Connector,28.9,50,15403,2026-05-31,CRITICAL
+NE-MO-79-042,MO-79,Mississippi River Scenic Route,42.1,58,16273,2025-12-25,CRITICAL
+NE-US-61-043,US-61,Hannibal Corridor,41.8,92,8101,2026-09-28,GOOD
+NE-US-61-044,US-61,Hannibal Corridor,29.3,72,12659,2026-02-20,GOOD
+NE-US-61-045,US-61,Hannibal Corridor,27.1,70,13995,2026-01-30,GOOD
